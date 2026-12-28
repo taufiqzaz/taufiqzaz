@@ -1,24 +1,39 @@
 <p align="center">
-  <img src="./assets/evolution.svg" width="100%" alt="Tau, software developer in Malaysia. Growth stages: HTML, CSS and JavaScript; React, TypeScript and Tailwind; Supabase and Postgres. Now building Langsai Invoice and LifeQuest." />
+  <img src="./assets/evolution.svg" width="100%" alt="Tau, software developer in Malaysia. Growth stages: HTML, CSS and JavaScript; React, TypeScript and Tailwind; Supabase and Postgres." />
 </p>
 
 ## About
 
-I'm a **software developer** from Seremban, building web apps **end to end**: UI/UX design, frontend, backend and deployment. I hold a **Bachelor of Information Technology (Hons.)** from UiTM Shah Alam.
+I'm a **software developer** from Seremban who builds web apps **end to end**, from database schema to deployed interface. I hold a **Bachelor of Information Technology (Hons.)** from UiTM Shah Alam.
 
-My backends lean on **PostgreSQL and Supabase**, with schema migrations, **Row Level Security**, role-based access and Edge Functions that keep secret keys off the client.
+**Frontend:** React, Next.js and TypeScript, styled with Tailwind CSS and shadcn/ui. I design for phones first and ship installable PWAs with service workers, in English and Bahasa Melayu.
 
-I work with **AI coding assistants** such as Claude Code to prototype and refactor faster, then I review, test and take ownership of every change before it ships.
+**Backend:** Supabase and PostgreSQL. I write schema migrations, enforce access with **Row Level Security** and roles in the database, and use Edge Functions so secret keys never reach the client.
 
-I care about **mobile-first, installable apps** that real people can use, in **English and Bahasa Melayu**. Away from the keyboard: games, Gundam model kits, running and bowling.
+**Quality and workflow:** unit tests with Vitest, automation scripts with Playwright, deployments on Vercel. I use AI coding assistants such as Claude Code to prototype and refactor, then review and test every change before it ships.
 
 ## Featured work
 
-| Project | What I built |
-|---|---|
-| [**QuestCen**](https://questcen.vercel.app/) | Gamified household finance app with shared households, savings goals, a separate admin panel and 83 unit tests |
-| [**Surau Taman Dato Wan**](https://surautamandatowan.com/) | Live community website with prayer time countdown, admin panel for the committee and offline fallback |
-| **Playvelope** | Company and school websites I build and maintain with Next.js and React |
+### [QuestCen](https://questcen.vercel.app/): gamified household finance
+`React` `TypeScript` `Vite` `Tailwind` `shadcn/ui` `Supabase`
+
+- Tracks income, expenses, savings goals and monthly commitments, with a next-month spending forecast
+- Shared households by invite code, with options to hide or split transactions
+- Separate admin panel for account recovery, moderation, stats and a full audit log
+- Pixel pet, XP, streaks and leaderboard to build money habits
+- 83 passing unit tests
+
+### [Surau Taman Dato Wan](https://surautamandatowan.com/): live community website
+`React 19` `Vite` `Tailwind v4` `shadcn/ui` `Supabase`
+
+- Prayer times with a live countdown, activities, announcements and financial reports
+- Admin panel so committee members update content without touching code
+- Installable PWA with an offline fallback
+
+## Currently building
+
+- **Langsai Invoice:** invoicing and payment reminders for Malaysian freelancers. React, Vite, shadcn/ui and Supabase, with the payment provider behind a swappable interface.
+- **LifeQuest:** all-in-one routine tracker, mobile-first and bilingual. React, Vite, Tailwind and Supabase, split into app, admin and backend repos.
 
 ## Tech stack
 
@@ -39,12 +54,6 @@ I care about **mobile-first, installable apps** that real people can use, in **E
 ![Tooling](https://skillicons.dev/icons?i=vite,vitest,git,github,postman,vercel,cloudflare)
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
-
-**Design and marketing**
-
-![Design](https://skillicons.dev/icons?i=figma,ai)
-
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
 
 ## Connect
 
