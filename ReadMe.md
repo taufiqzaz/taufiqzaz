@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/evolution.svg" width="100%" alt="Muhammad Taufiq, software developer in Malaysia. Stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase, PostgreSQL, Row Level Security, Edge Functions, Vitest." />
+  <img src="./evolution.svg" width="100%" alt="Muhammad Taufiq, software developer in Malaysia. Stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase, PostgreSQL, Row Level Security, Edge Functions, Vitest." />
 </p>
 
 ## About
