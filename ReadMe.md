@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/evolution.svg" width="100%" alt="Tau, software developer in Malaysia. Growth stages: HTML, CSS and JavaScript; React, TypeScript and Tailwind; Supabase and Postgres." />
+  <img src="./assets/evolution.svg" width="100%" alt="Muhammad Taufiq, software developer in Malaysia. Stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase, PostgreSQL, Row Level Security, Edge Functions, Vitest." />
 </p>
 
 ## About
